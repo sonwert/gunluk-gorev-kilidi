@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.GunlukGorevKilidi" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/emerald_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/emerald_soft</item>
+        <item name="colorOnPrimaryContainer">@color/emerald_dark</item>
+        <item name="colorSecondary">@color/emerald_accent</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorError">@color/danger_red</item>
+        <item name="colorOnError">@color/white</item>
+        <item name="android:colorBackground">@color/surface_bg</item>
+        <item name="android:statusBarColor">@color/emerald_dark</item>
+        <item name="android:navigationBarColor">@color/surface_bg</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <style name="Theme.GunlukGorevKilidi.Prompt" parent="Theme.GunlukGorevKilidi">
+        <item name="android:windowBackground">@color/emerald_dark</item>
+        <item name="android:statusBarColor">@color/emerald_dark</item>
+        <item name="android:navigationBarColor">@color/emerald_dark</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>

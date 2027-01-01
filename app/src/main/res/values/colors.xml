@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="emerald_dark">#143528</color>
+    <color name="emerald_primary">#1B4332</color>
+    <color name="emerald_accent">#2D6A4F</color>
+    <color name="emerald_soft">#E9F2EC</color>
+    <color name="gold_accent">#B68D40</color>
+    <color name="gold_soft">#F7F1E3</color>
+    <color name="danger_red">#B02A37</color>
+    <color name="danger_soft">#FCECEE</color>
+    <color name="surface_bg">#F4F7F5</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="border_subtle">#D8E2DC</color>
+    <color name="text_primary">#1A2420</color>
+    <color name="text_secondary">#52615A</color>
+    <color name="white">#FFFFFF</color>
+</resources>

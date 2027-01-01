@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <EditText
+        android:id="@+id/etTaskTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Görev adı (ör. 30 dk Kur'an-ı Kerim)"
+        android:inputType="textCapSentences"
+        android:maxLines="2" />
+
+    <EditText
+        android:id="@+id/etTaskDetail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:hint="Kısa açıklama (isteğe bağlı)"
+        android:inputType="textCapSentences"
+        android:maxLines="2" />
+</LinearLayout>
